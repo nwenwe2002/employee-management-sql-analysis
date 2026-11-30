@@ -50,5 +50,7 @@ The project uses the MySQL Employees Sample Database, which contains employee, d
 - MySQL 8.0
 - MySQL Workbench
 
+## Disclaimer
 
+The MySQL Employees Sample Database is used for educational and practice purposes only. The data is provided as a sample dataset and should not be considered a representation of any real organisation's current workforce or salary information.
 
