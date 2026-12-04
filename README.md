@@ -1,19 +1,18 @@
 # Employee Management SQL Analysis
 
 ## Project Overview
+
 This project uses the MySQL Employees Sample Database, which contains employee, salary, department, and job title information.
 
-This mini project uses employee data to demonstrate how SQL can be used to analyse workforce information, explore salary trends, and answer business-related questions.
-
-The project focuses on learning and practising core SQL concepts to extract meaningful insights from employee data.
+The project focuses on using SQL to explore employee information, analyse salary trends, and answer business-related questions.
 
 ## Project Objectives
 
-- Analyse employee information and department distribution
-- Explore salary trends and employee salary growth
-- Identify the highest-paid employees and common job titles
-- Examine employee department changes and gender distribution
-- Build practical SQL skills using a real-world employee dataset
+- Analyse employee information and department distribution.
+- Explore salary trends and employee salary growth.
+- Identify the highest-paid employees and common job titles.
+- Examine employee department changes and gender distribution.
+- Practise SQL using a real-world sample dataset.
 
 ## Key Questions Answered
 
@@ -26,6 +25,19 @@ The project focuses on learning and practising core SQL concepts to extract mean
 - Find departments with the most gender diversity.
 - Find each department manager’s average managed salary.
 - Create a view of current employees with salary information, then create a stored procedure to generate department-level summaries.
+
+## SQL Concepts Used
+
+- SELECT, WHERE, ORDER BY
+- Aggregate Functions (SUM, AVG, COUNT, MAX, MIN)
+- GROUP BY and HAVING
+- JOIN
+- Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions (RANK, ROW_NUMBER, PARTITION BY)
+- CASE Statements
+- Date Functions
+- Stored Procedures
 
 ## Dataset Description
 
@@ -47,10 +59,19 @@ The project uses the MySQL Employees Sample Database, which contains employee, d
 | title | Employee's job title | Text |
 
 ## Tools & Technologies
+
 - MySQL 8.0
 - MySQL Workbench
 
+## How to Run the Project
+
+1. Download and import the MySQL Employees Sample Database.
+2. Open `Employee_Management_SQL_Project.sql` in MySQL Workbench.
+3. Use the `employees` database.
+4. Execute the SQL script to perform the analysis.
+5. Check the query results.
+
 ## Disclaimer
 
-The MySQL Employees Sample Database is used for educational and practice purposes only. The data is provided as a sample dataset and should not be considered a representation of any real organisation's current workforce or salary information.
+The MySQL Employees Sample Database is used for educational and practice purposes only. The data is provided as a sample dataset and does not represent any real organisation's current workforce or salary information.
 
